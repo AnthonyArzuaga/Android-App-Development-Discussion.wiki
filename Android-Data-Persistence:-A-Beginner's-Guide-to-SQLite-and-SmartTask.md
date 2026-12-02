@@ -9,6 +9,7 @@ Terms:
 * **Table:** Helps to organize data.
 * **Row:** Individual record.
 * **Column:** Type of information.
+
 In Android SQLiteOpenHelper helps in creating and managing SQLite databases.
 ## 3. Basic Database Operations (CRUD)
 CRUD involves four basic functions of database management:
@@ -16,6 +17,7 @@ CRUD involves four basic functions of database management:
 * **Read:** See saved tasks.
 * **Update:** Modify the task information.
 * **Delete:** Delete a task.
+
 SmartTask enables the CRUD functions to handle employee task assignments and tracking.
 ## 4. Applying SQLite to SmartTask Example
 Information that can be stored using SQLite includes:
@@ -24,6 +26,7 @@ Information that can be stored using SQLite includes:
 * Priority of tasks.
 * Status of task completion.
 ## 5. Wireframes and Application Design
+
 It is essential that developers design wireframes prior to programming in order to visualize the appearance and functionality of the application.
 Wireframes for SmartTask should include:
 1. Login screen.
@@ -32,6 +35,7 @@ Wireframes for SmartTask should include:
 1. Communication.
 1. Document storage.
 1. Productivity analytics.
+
 Wireframes will enable the determination of the data required on each screen. Such data can then be put into database tables.
 ## 6. Using Google Cloud Platform (GCP)
 Google Cloud-based services will assist SQLite in offering online storage and sync.
@@ -40,6 +44,7 @@ These are:
 * Cloud Firestore for sharing and syncing tasks.
 * Firebase Cloud Messaging for notifications.
 * Google Cloud Storage for files.
+
 SQLite offers local storage, whereas cloud storage allows information to be shared amongst authorized users.
 GCP eligible credit can support students to test out cloud services and implement their application functionality.
 ## 7. Conclusion
@@ -47,6 +52,9 @@ Database management is an essential component in the development of mobile appli
 For SmartTask, the SQLite database can handle all local task data while Google Cloud provides further services.
 ## 8. Resources
 https://developer.android.com/training/data-storage/sqlite
+
 https://developer.android.com/training/data-storage/room
+
 https://firebase.google.com/docs
+
 https://docs.cloud.google.com/docs
